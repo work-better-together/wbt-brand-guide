@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/svg+xml" href="assets/Logos/WBT-20260505-Favicon-Intentional-Blue.svg">
+  <link rel="apple-touch-icon" href="assets/Logos/apple-touch-icon.png">
+  <meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Email Signature — Work Better Together</title>
+  <link rel="stylesheet" href="tokens/tokens.css">
+  <style>
+    @font-face { font-family: 'League Spartan'; src: url('assets/Fonts/LeagueSpartan-Variable.ttf') format('truetype'); font-weight: 100 900; }
+    @font-face { font-family: 'Lora'; src: url('assets/Fonts/Lora-Variable.ttf') format('truetype'); font-weight: 400 700; font-style: normal; }
+    @font-face { font-family: 'Lora'; src: url('assets/Fonts/Lora-Italic-Variable.ttf') format('truetype'); font-weight: 400 700; font-style: italic; }
+    @font-face { font-family: 'Inconsolata'; src: url('assets/Fonts/Inconsolata-Variable.ttf') format('truetype'); font-weight: 200 900; }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { background: var(--surface-canvas); color: var(--ink-default); font-family: var(--font-body); line-height: 1.6; }
+    .page { max-width: var(--container-default); margin: 0 auto; padding: var(--page-padding-y) var(--page-padding-x) var(--space-24); }
+
+    .page-header { margin-bottom: var(--gap-section); padding-bottom: var(--space-8); border-bottom: 1px solid var(--border-subtle); }
+    .page-header h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(36px, 5vw, 56px); letter-spacing: -0.02em; line-height: 1; color: var(--ink-default); margin-bottom: 12px; }
+    .page-header p { font-family: var(--font-display); font-weight: 400; font-size: 17px; color: var(--ink-default); max-width: 560px; }
+
+    .section-label { font-family: var(--font-display); font-weight: 500; font-size: 14px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-default); padding-bottom: 12px; border-bottom: 1px solid var(--border-subtle); margin-bottom: 24px; }
+    .section-intro { font-family: var(--font-body); font-size: 15px; color: var(--ink-default); max-width: 720px; margin-bottom: 28px; line-height: 1.65; }
+    .section-block { margin-bottom: 96px; }
+    .hkt-sig label, .hkt-sig .hkt-sig-btn, .hkt-sig-how li b { font-family: var(--font-display); }
+    @media (max-width: 700px) { .section-block { margin-bottom: 56px; } }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <header class="page-header">
+    <h1>Email Signature</h1>
+    <p>Sign off the same way every time: your name, the wordmark, and how to reach&nbsp;you.</p>
+  </header>
+
+  <div class="section-block" id="maker">
+    <div class="section-label">Make your signature</div>
+    <p class="section-intro">One signature for everyone: your name and title, the wordmark in Intentional Blue at its compact size, then how to reach you. Text is Arial in Grounded Black, so it looks the same in every inbox. Fill in your details, copy, and paste it into your email&nbsp;program.</p>
+<!-- sig:start -->
+<style>
+  /* Email signature maker (hkt-brand-guide-builder/scripts/email-signature). UI takes the guide's own type and colors. */
+  .hkt-sig { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: clamp(20px, 3vw, 40px); align-items: start; }
+  @media (max-width: 900px) { .hkt-sig { grid-template-columns: minmax(0, 1fr); } }
+  .hkt-sig, .hkt-sig-how { font-variant-ligatures: none; font-feature-settings: "liga" 0, "dlig" 0, "clig" 0; }
+  .hkt-sig form { display: grid; gap: 14px; margin: 0; }
+  .hkt-sig label { display: grid; gap: 6px; font-weight: 600; font-size: 15px; line-height: 1.2; }
+  .hkt-sig label small { font-weight: 400; font-size: 13px; }
+  .hkt-sig input { font: inherit; font-size: 16px; font-weight: 400; line-height: 1.4; color: inherit; background: #fff; border: 1px solid currentColor; border-radius: 0; padding: 10px 12px; width: 100%; box-sizing: border-box; }
+  .hkt-sig input::placeholder { color: #6b6b6b; opacity: 1; }
+  .hkt-sig input:focus { outline: 2px solid currentColor; outline-offset: 1px; }
+  .hkt-sig .hkt-sig-mail { background: #fff; color: #151515; outline: 1px solid currentColor; }
+  .hkt-sig .hkt-sig-bar { padding: 10px 16px; border-bottom: 1px solid #d8d8d8; font: 600 13px/1.2 Arial, Helvetica, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: #151515; }
+  .hkt-sig .hkt-sig-body { padding: 28px 24px 32px; overflow-x: auto; }
+  .hkt-sig .hkt-sig-greet { font: 14px/1.4 Arial, Helvetica, sans-serif; color: #151515; margin-bottom: 22px; }
+  .hkt-sig .hkt-sig-acts { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 16px; }
+  .hkt-sig .hkt-sig-btn { font: inherit; font-size: 15px; font-weight: 600; padding: 10px 16px; background: transparent; color: inherit; border: 1.5px solid currentColor; border-radius: 0; cursor: pointer; }
+  .hkt-sig .hkt-sig-btn:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .hkt-sig .hkt-sig-status { font-size: 15px; min-height: 1.4em; }
+  .hkt-sig-how { list-style: none; padding: 0; margin: clamp(32px, 4vw, 56px) 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px clamp(20px, 3vw, 40px); }
+  .hkt-sig-how li { border-top: 1px solid currentColor; padding-top: 12px; font-size: 16px; line-height: 1.5; }
+  .hkt-sig-how li b { display: block; margin-bottom: 6px; }
+</style>
+  <div class="hkt-sig">
+    <form id="sig-form" autocomplete="on" novalidate>
+      <label for="sig-name">Name<input id="sig-name" type="text" autocomplete="name" placeholder="Your Name"></label>
+      <label for="sig-role">Title<input id="sig-role" type="text" autocomplete="organization-title" placeholder="Your Title"></label>
+      <label for="sig-phone">Phone<input id="sig-phone" type="tel" autocomplete="tel" placeholder="212.555.0100"></label>
+      <label for="sig-email">Email<input id="sig-email" type="email" autocomplete="email" placeholder="name@organization.org"></label>
+      <label for="sig-address">Office address <small>Optional</small><input id="sig-address" type="text" autocomplete="street-address" placeholder="Street, City, State ZIP"></label>
+      <label for="sig-web">Website <small>Optional</small><input id="sig-web" type="text" autocomplete="url" inputmode="url" placeholder="organization.org"></label>
+    </form>
+    <div>
+      <div class="hkt-sig-mail" aria-label="Signature preview">
+        <div class="hkt-sig-bar">Preview</div>
+        <div class="hkt-sig-body"><div class="hkt-sig-greet">Best,</div><div id="sig-out"></div></div>
+      </div>
+      <div class="hkt-sig-acts">
+        <button type="button" class="hkt-sig-btn" id="sig-copy">Copy signature</button>
+        <button type="button" class="hkt-sig-btn" id="sig-copy-html">Copy HTML</button>
+        <span class="hkt-sig-status" id="sig-status" role="status" aria-live="polite"></span>
+      </div>
+    </div>
+  </div>
+  <ul class="hkt-sig-how">
+    <li><b>Gmail</b>Settings › See all settings › General › Signature › Create new. Paste into the box, set it for new emails and replies, then Save Changes at the bottom of the&nbsp;page.</li>
+    <li><b>Outlook</b>Settings › Accounts › Signatures › New signature (on a Mac: Outlook › Settings › Signatures). Paste, set it as the default, and&nbsp;save.</li>
+    <li><b>Apple Mail and iPhone</b>Mail › Settings › Signatures on a Mac; Settings › Apps › Mail › Signature on iPhone. Paste, then send yourself a&nbsp;test.</li>
+    <li><b>Leave a field empty</b>It drops out of the signature. No photos, quotes, banners or extra&nbsp;colors.</li>
+    <li><b>If the logo doesn't show</b>Your email program is blocking pictures. Click "Load images" once, or use Copy HTML with your IT team's signature&nbsp;tool.</li>
+  </ul>
+<script>
+(() => {
+  const C = {"logo": "assets/Email/WBT-20261215-Email-Signature-Logo.png", "text_logo": false, "w": 140, "h": 57, "alt": "Work Better Together", "link": "", "pos": "middle", "ink": "#1F1E1E", "org": "", "address": "", "website": null, "social": [], "fmt": "dots", "prefix": {"phone": "", "email": ""}, "def": {"name": "Your Name", "role": "Your Title", "phone": "212.555.0100", "email": "name@organization.org", "address": "", "web": ""}, "keys": ["name", "role", "phone", "email", "address", "web"]};
+  // Pasted signatures need a full link to the logo. The email folder stays outside the sign-in gate so mail apps can load it.
+  const LOGO = C.logo ? new URL(C.logo, location.href).href : '';
+  const $ = id => document.getElementById(id);
+  const esc = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const fmtPhone = t => { if (C.fmt === 'asis') return t.trim(); const d = t.replace(/\D/g, ''); const n = d.length === 11 && d[0] === '1' ? d.slice(1) : d; if (n.length !== 10) return t.trim();
+    const a = n.slice(0, 3), b = n.slice(3, 6), c = n.slice(6); return C.fmt === 'dashes' ? `${a}-${b}-${c}` : C.fmt === 'parens' ? `(${a}) ${b}-${c}` : `${a}.${b}.${c}`; };
+  const F = `font-family:Arial,Helvetica,sans-serif;color:${C.ink};`;
+  const href = w => /^https?:\/\//i.test(w) ? w : 'https://' + w;
+  const bare = w => w.replace(/^https?:\/\//i, '').replace(/\/$/, '');
+  function build() {
+    const v = k => { const el = $('sig-' + k); if (!el) return ''; return el.value.trim() || (el.dataset.touched ? '' : C.def[k] || ''); };
+    const name = v('name'), pron = v('pronouns'), role = v('role'), phone = fmtPhone(v('phone')), email = v('email');
+    const address = C.address || v('address');
+    const web = C.website ? C.website : (v('web') ? { text: bare(v('web')), href: href(v('web')) } : null);
+    const td = (h, pad, extra) => `<tr><td style="${F}font-size:13px;line-height:18px;padding:${pad || '0'};mso-line-height-rule:exactly;${extra || ''}">${h}</td></tr>`;
+    const link = (t, h, u) => `<a href="${esc(h)}" style="${F}text-decoration:${u ? 'underline' : 'none'};">${esc(t)}</a>`;
+    let top = '', rest = '';
+    if (name) top += td(esc(name) + (pron ? `<span style="font-weight:normal;"> (${esc(pron)})</span>` : ''), '0', 'font-size:15px;font-weight:bold;');
+    if (role) top += td(esc(role));
+    if (C.org) top += td(esc(C.org));
+    if (address) rest += td(esc(address));
+    if (phone) rest += td(esc(C.prefix.phone || '') + esc(phone));
+    if (email) rest += td(esc(C.prefix.email || '') + link(email, 'mailto:' + email, false));
+    const links = [];
+    if (web) links.push(link(web.text, web.href, true));
+    C.social.forEach(([t, h]) => links.push(link(t, h, true)));
+    if (links.length) rest += td(links.join(' &nbsp;|&nbsp; '));
+    let img = `<img src="${LOGO}" width="${C.w}" height="${C.h}" alt="${esc(C.alt)}" style="display:block;border:0;outline:none;width:${C.w}px;height:${C.h}px;">`;
+    if (C.text_logo) img = `<span style="${F}font-size:17px;line-height:22px;font-weight:bold;">${esc(C.alt)}</span>`;
+    if (C.link) img = `<a href="${esc(C.link)}" style="text-decoration:none;">${img}</a>`;
+    let rows;
+    if (C.pos === 'bottom') rows = top + rest + `<tr><td style="padding:${top || rest ? '12px' : '0'} 0 0 0;">${img}</td></tr>`;
+    else if (C.pos === 'top') rows = `<tr><td style="padding:0 0 ${top || rest ? '12px' : '0'} 0;">${img}</td></tr>` + top + (top && rest ? `<tr><td style="height:10px;line-height:10px;font-size:10px;mso-line-height-rule:exactly;">&nbsp;</td></tr>` : '') + rest;
+    else rows = top + `<tr><td style="padding:${top ? '12px' : '0'} 0 10px 0;">${img}</td></tr>` + rest;
+    return `<table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;${F}">${rows}</table>`;
+  }
+  const render = () => { $('sig-out').innerHTML = build(); };
+  // An emptied field drops out; an untouched field shows the sample.
+  C.keys.forEach(k => { const el = $('sig-' + k); el.dataset.touched = ''; el.addEventListener('input', () => { if (!el.value) el.dataset.touched = '1'; else delete el.dataset.touched; render(); }); });
+  const say = t => { $('sig-status').textContent = t; clearTimeout(say.t); say.t = setTimeout(() => $('sig-status').textContent = '', 4000); };
+  async function copyRich() {
+    const h = build(), text = $('sig-out').innerText;
+    try { await navigator.clipboard.write([new ClipboardItem({ 'text/html': new Blob([h], { type: 'text/html' }), 'text/plain': new Blob([text], { type: 'text/plain' }) })]); say('Copied. Paste it into your signature settings.'); }
+    catch (e) { const r = document.createRange(); r.selectNodeContents($('sig-out')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); const ok = document.execCommand('copy'); s.removeAllRanges(); say(ok ? 'Copied. Paste it into your signature settings.' : 'Select the preview and copy it with Ctrl+C or Cmd+C.'); }
+  }
+  async function copyHtml() { try { await navigator.clipboard.writeText(build()); say('HTML copied.'); } catch (e) { say('Copy failed. Try a different browser.'); } }
+  $('sig-copy').addEventListener('click', copyRich); $('sig-copy-html').addEventListener('click', copyHtml);
+  render();
+})();
+</script>
+<!-- sig:end -->
+  </div>
+
+</div>
+<script src="nav.js"></script>
+</body>
+</html>

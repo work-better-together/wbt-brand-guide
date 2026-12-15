@@ -22,7 +22,8 @@
     { file: 'collage-maker.html',         title: 'Collage Maker', num: '18' },
     { file: 'deck-template/index.html',   title: 'Deck Template', num: '19' },
     { file: 'newsletter.html',            title: 'Newsletter',    num: '20' },
-    { file: 'downloads.html',             title: 'Downloads',     num: '21' }
+    { file: 'email-signature.html',       title: 'Email Signature', num: '21' },
+    { file: 'downloads.html',             title: 'Downloads',     num: '22' }
   ];
 
   const here = decodeURIComponent((location.pathname.split('/').pop() || '')).replace(/\.html$/i, '').toLowerCase();
@@ -312,6 +313,7 @@
       { file: 'collage-maker.html',        title: 'Collage Maker' },
       { file: 'deck-template/index.html',  title: 'Deck Template' },
       { file: 'newsletter.html',           title: 'Newsletter' },
+      { file: 'email-signature.html',      title: 'Email Signature' },
       { file: 'downloads.html',            title: 'Downloads' },
     ]},
   ];

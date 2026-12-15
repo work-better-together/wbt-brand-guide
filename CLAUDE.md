@@ -121,6 +121,7 @@ Brand guide pages are named as kebab-case slugs of their nav title. Nav groups a
 | collage-maker.html | Collage Maker | Tools |
 | deck-template/index.html | Deck Template | Tools |
 | newsletter.html | Newsletter | Tools |
+| email-signature.html | Email Signature | Tools |
 | downloads.html | Downloads | Tools |
 | type-scale.html | Type Scale | not in nav; linked from Tokens |
 
@@ -204,3 +205,6 @@ The Claude skill `wbt-brand` (one version for everyone) lives at `~/.claude/skil
 
 - `assets/Reference/` — screenshots, pasted images, temporary captures. Low-value, not linked from pages.
 - `assets/Reference Documents/` — source PDFs (proposals, brand DNA). Substantive docs.
+
+## Decisions log
+- 2026-12-15: Email Signature page (email-signature.html, chapter 21): maker from hkt-brand-guide-builder/scripts/email-signature; logo WBT-20261020-Wordmark-Intentional-Blue.svg at 140 × 57 (the Compact size the Logo page gives for sigs); config email-signature.json. Downloads → 22. Logo PNG in assets/Email/ (repo folder convention; this site has no sign-in gate). Added to nav.js ORDER and the Tools group, and a Tools card on the home page.

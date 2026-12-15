@@ -76,6 +76,7 @@ WBT Brand Guide/
 | Collage Maker | collage-maker.html |
 | Deck Template | deck-template/index.html |
 | Newsletter | newsletter.html |
+| Email Signature | email-signature.html |
 | Downloads | downloads.html |
 
 ---
